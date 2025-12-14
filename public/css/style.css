@@ -1,0 +1,51 @@
+:root {
+    --primary-green: #2ecc71;
+    --light-green: #e6ffe6;
+    --dark-green: #27ae60;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff; /* White background for the entire body */
+    color: #333;
+}
+
+.primary-text {
+    color: var(--primary-green) !important;
+}
+
+#sidebar-wrapper .list-group-item.active {
+    background-color: var(--primary-green);
+    color: #fff;
+}
+
+#page-content-wrapper {
+    background-color: #ffffff; /* Explicitly set main content background to white */
+}
+
+.card .primary-text {
+    border: 1px solid var(--primary-green);
+}
+
+.btn-success {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.btn-success:hover {
+    background-color: var(--dark-green);
+    border-color: var(--dark-green);
+}
+
+.card {
+    border-radius: 0.75rem;
+    border: none;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+}
+
+.form-control:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 0.25rem rgba(46, 204, 113, 0.25);
+}
+
+/* Navbar and Sidebar styling will be added later */
